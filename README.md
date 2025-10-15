@@ -20,6 +20,7 @@ At the end of the project, we accomplished the following:
 >>> Sign in to the Azure portal.
 
 >>> Provision an Azure Cosmos DB account by using the values in the following table. For any property that is not specified, use the default value.
+
 Property   ---------------   Value
 1. API	Azure Cosmos DB for NoSQL
 2. Workload Type:	Production
@@ -34,6 +35,7 @@ Property   ---------------   Value
 It will take approximately 2-3 minutes to deploy the Cosmos DB account.
 
 >>> Create a container in the new database by using the values in the following table. For any property that is not specified, use the default value.
+
 Property  ---------------	Value
 1. Database id (new)	realEstate
 2. Container id	listings
