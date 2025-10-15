@@ -9,7 +9,7 @@ At the end of the project, we accomplished the following:
 3. Imported documents into a Cosmos DB container.
 4. Tested connectivity to the Cosmos DB database.
 
-##steps
+## steps
 1. Configure an Azure Cosmos DB database that will be used by the web app.
 2. First, create a Cosmos DB account.
 3. Next, we will create a container and then populate the container with items.
@@ -20,7 +20,7 @@ At the end of the project, we accomplished the following:
 >>> Sign in to the Azure portal.
 
 >>> Provision an Azure Cosmos DB account by using the values in the following table. For any property that is not specified, use the default value.
->>> Property   ---------------   Value
+Property   ---------------   Value
 1. API	Azure Cosmos DB for NoSQL
 2. Workload Type:	Production
 3. Resource Group:	CSSClod55552305
@@ -34,7 +34,7 @@ At the end of the project, we accomplished the following:
 It will take approximately 2-3 minutes to deploy the Cosmos DB account.
 
 >>> Create a container in the new database by using the values in the following table. For any property that is not specified, use the default value.
->>> Property  ---------------	Value
+Property  ---------------	Value
 1. Database id (new)	realEstate
 2. Container id	listings
 3. Partition key	/State
